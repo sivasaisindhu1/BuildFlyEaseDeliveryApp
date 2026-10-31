@@ -1,0 +1,10 @@
+{
+  "description": "Arrange convenient luggage pickup and delivery for travel, moving, and relocation, with transparent INR estimates, booking management, and simulated shipment tracking.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
